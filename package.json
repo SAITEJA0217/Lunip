@@ -1,0 +1,28 @@
+{
+  "name": "avesya",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AVESYA — Offline-First Windows Desktop Automation Assistant",
+  "license": "MIT",
+  "scripts": {
+    "dev": "pnpm --filter @avesya/desktop dev",
+    "tauri:dev": "pnpm --filter @avesya/desktop tauri dev",
+    "build": "pnpm -r build",
+    "tauri:build": "pnpm --filter @avesya/desktop tauri build",
+    "test": "vitest run",
+    "test:unit": "vitest run tests/unit",
+    "test:security": "vitest run tests/security",
+    "test:integration": "vitest run tests/integration",
+    "test:e2e": "vitest run tests/e2e",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.5.0",
+    "typescript": "^5.8.2",
+    "vitest": "^3.1.1"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  }
+}

@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs & Tauri artifacts
+dist/
+build/
+target/
+.tauri/
+*.exe
+*.msi
+*.nsis
+*.dll
+
+# Local runtime data, databases, recordings & models
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+data/database/
+data/recordings/
+data/screenshots/
+data/models/*.bin
+data/models/*.gguf
+data/models/*.onnx
+data/models/vosk-*
+apps/desktop/public/models/*.bin
+*.wav
+*.mp3
+*.ogg
+*.flac
+
+# Secrets, certificates & environment files
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+
+# Logs & temporary files
+*.log
+tmp/
+temp/
+.DS_Store
+Thumbs.db
